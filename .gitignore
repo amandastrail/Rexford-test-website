@@ -37,12 +37,18 @@
 # (These come after !/*.html — later rules win.)
 /summer-job-agreement.html
 /_mockup.html
+# Stock plans catalog: NOT LAUNCHED. Remove these two lines at launch.
+/plans.html
+/plan-*.html
 
 # Image assets used by the site
 !/Brand Asset/
 !/Affiliated Logos/
 !/Kendra.jpg
 !/Kallie.jpg
+!/plan-images/
+/plan-images/*
+!/plan-images/halden-front-midday.jpg
 
 # ...but not the internal brand book, and not raw font files
 # (pages load Jost + Inter from Google Fonts, so no .ttf ships).
